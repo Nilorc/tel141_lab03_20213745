@@ -59,6 +59,7 @@ Las VMs obtienen IP dinámica por DHCP y tienen acceso a Internet (ping 8.8.8.8)
 ---
 
 ## 🚀 Orden de ejecución
+<img width="880" height="842" alt="image" src="https://github.com/user-attachments/assets/31925fde-705b-4b1b-bef0-710a1855a8f3" />
 
 ```bash
 # 1. Clonar el repositorio
@@ -72,4 +73,3 @@ chmod +x *.sh
 ./vm_orchestrator_final.sh
 
 
-<img width="880" height="842" alt="image" src="https://github.com/user-attachments/assets/aa080e0f-66f1-4ae6-8e40-849f3b26840f" />
