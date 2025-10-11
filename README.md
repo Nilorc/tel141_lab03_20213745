@@ -70,3 +70,6 @@ chmod +x *.sh
 
 # 3. Ejecutar orquestador final
 ./vm_orchestrator_final.sh
+
+
+<img width="880" height="842" alt="image" src="https://github.com/user-attachments/assets/aa080e0f-66f1-4ae6-8e40-849f3b26840f" />
