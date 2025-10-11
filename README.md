@@ -58,9 +58,9 @@ Las VMs obtienen IP dinámica por DHCP y tienen acceso a Internet (ping 8.8.8.8)
 
 ---
 
-## 🚀 Orden de ejecución
+## 🤓 Topologia
 <img width="880" height="842" alt="image" src="https://github.com/user-attachments/assets/31925fde-705b-4b1b-bef0-710a1855a8f3" />
-
+## 🚀 Orden de ejecución
 ```bash
 # 1. Clonar el repositorio
 git clone https://github.com/<usuario>/<repositorio>.git
