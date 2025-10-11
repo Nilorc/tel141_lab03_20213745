@@ -48,7 +48,7 @@ Las VMs obtienen IP dinámica por DHCP y tienen acceso a Internet (ping 8.8.8.8)
 
 | Archivo | Descripción | Ejecución |
 |----------|-------------|-----------|
-| `init_ofs.sh` | Inicializa el **OpenFlow Switch (OFS)** y configura sus puertos troncales. | server2 (OFS) |
+| `init_ofs.sh` | Inicializa el **OpenFlow Switch (OFS)** y configura sus puertos troncales. | server (OFS) |
 | `init_headnode.sh` | Configura el **HeadNode**, crea el bridge `br-hn` y habilita el forwarding. | server1 (HeadNode) |
 | `net_create.sh` | Crea namespaces DHCP, veths y lanza `dnsmasq` por VLAN. | server1 (HeadNode) |
 | `internet_connectivity.sh` | Configura NAT y reglas de forwarding para salida a Internet. | server1 (HeadNode) |
